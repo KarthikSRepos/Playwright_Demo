@@ -1,0 +1,24 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test E2EwithStorageStage.spec.js",
+    "CustomScriptforSmoke": "npx playwright test --grep @Smoke"
+  },
+  "devDependencies": {
+    "@azure/identity": "^4.13.2",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/mcp": "^0.0.76",
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^25.3.3",
+    "allure-playwright": "^3.10.2"
+  },
+  "dependencies": {
+    "exceljs": "^3.4.0"
+  }
+}

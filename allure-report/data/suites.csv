@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6163","@Smoke Login page","","2026-08-19","passed","2026-08-19","","UIAUtomationPractice.spec.js","",""
+"","6350","@Smoke Login page Practice","","2026-08-19","passed","2026-08-19","","UIAUtomationPractice.spec.js","",""
+"","8270","@Regression Login page Practice duplicate","","2026-08-19","passed","2026-08-19","","UIAUtomationPractice.spec.js","",""

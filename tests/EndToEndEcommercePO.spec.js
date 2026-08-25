@@ -80,7 +80,7 @@ customtest.only(`End to End Automation of Product`, async({ page, testDataforOrd
     //const loginpage = new LoginPage(page);
     //const dashboardpage = new DashBoardPage(page);
     //const paymentPages = new PaymentPages(page);
-    console.log("Testing QAOPS");
+    console.log("Testing QAOPS pull request");
     const poManager = new POManager(page);
     await poManager.getLoginpage().login();
     await poManager.getLoginpage().Loginactions(testDataforOrder.userEmail, testDataforOrder.Password);

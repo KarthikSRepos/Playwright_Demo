@@ -4,7 +4,8 @@ const { DefaultAzureCredential } = require('@azure/identity');
 const config = require('./playwright.config.js');
 
 /* Learn more about service configuration at https://aka.ms/pww/docs/config */
-export default defineConfig(
+//export default defineConfig(
+module.exports = defineConfig(
   config,
   createAzurePlaywrightConfig(config, {
     exposeNetwork: '<loopback>',

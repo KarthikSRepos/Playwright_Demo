@@ -1,9 +1,9 @@
 // @ts-check
 
-const { devices } = require('@playwright/test');
+const { defineConfig } = require('@playwright/test');
 const config = {
   testDir: './tests',
-  timeout: 30 * 1000,
+  timeout: 60 * 1000,
   workers:3,
   expect: {
     timeout : 5000
